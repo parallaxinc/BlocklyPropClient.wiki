@@ -1,2 +1,2 @@
-- [BlocklyPropClient Home](https://github.com/PropGit/BlocklyPropClient/wiki/BlocklyPropClient)
-- [Developers](https://github.com/PropGit/BlocklyPropClient/wiki/Developers)
+- [BlocklyPropClient Home](https://github.com/parallaxinc/BlocklyPropClient/wiki)
+- [Developers](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers)
