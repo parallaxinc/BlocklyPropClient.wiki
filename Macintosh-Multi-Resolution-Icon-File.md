@@ -1,0 +1,3 @@
+The BlocklyPropClient.icns file is a .png file that's been converted to the Mac ICNS file format and automatically stored (by the [BlocklyPropClient.macos.spec build script](https://github.com/parallaxinc/BlocklyPropClient/wiki/BlocklyPropClient.macos.spec-Creation-Details)) in the application bundle's Resources folder.
+
+There are a number of utilities that can perform this conversion.  In this case, when the v0.5.3/v0.5.4 bundle was created, the [FastIcns utility](http://projects.digitalwaters.net/fasticns.html) was used to convert the blocklyprop.png file to the BlocklyPropClient.icns file.  The article that led to the discovery of this utility was [Alvin Alexander's How to create Mac ICNS files](http://alvinalexander.com/apple/mac-osx-create-icns-file-icon-png-free).
