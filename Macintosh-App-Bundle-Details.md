@@ -13,7 +13,7 @@ The structure is summarized as follows:
       - __tcl__ _subfolder symbolic link_
       - __tk__ _subfolder symbolic link_
     - __Resources__ _subfolder_
-      - BlocklyPropClient.icns _icon file_
+      - [BlocklyPropClient.icns](https://github.com/parallaxinc/BlocklyPropClient/wiki/Macintosh-Multi-Resolution-Icon-File) _icon file_
       - __include__ _subfolder_
           - other libraries
       - __lib__ _subfolder_
