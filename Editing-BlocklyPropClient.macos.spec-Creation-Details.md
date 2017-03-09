@@ -1,5 +1,3 @@
-# BlocklyPropClient.macos.spec Details
-
 The BlocklyPropClient.macos.spec is the build specification file for Mac OS.  This file contains Python executable source generated automatically by the ```pyi-makespec``` command and also later amended to include features not expressible via the pyi-makespec command-line options.
 
 At the time of this writing, here is the [complete BlocklyPropClient.macos.spec](https://github.com/parallaxinc/BlocklyPropClient/blob/demo/BlocklyPropClient.macos.spec) file to use during Building and Packaging.
