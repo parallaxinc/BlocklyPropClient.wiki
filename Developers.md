@@ -4,7 +4,7 @@ This information only applies to developers and advanced users.  Most users shou
 
 ***
 
-# Developers
+# For Developers Only
 
 To build and package BlocklyProp Client, configure your system and then perform the appropriate build and package steps.
 
