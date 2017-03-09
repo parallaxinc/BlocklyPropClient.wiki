@@ -1,4 +1,3 @@
-# System Configuration: Windows
 These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Windows).
 
 ## Windows Configuration
