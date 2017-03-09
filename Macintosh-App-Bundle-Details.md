@@ -1,4 +1,4 @@
-Starting with BlocklyPropClient v0.5.4, the application is distributed in a Macintosh Application Bundle format that follows Apple's guidelines.
+Starting with BlocklyPropClient v0.5.4, the application is distributed in a Macintosh Application Bundle format that follows Apple's guidelines.  This bundle is automatically created through the execution of the [BlocklyPropClient.macos.spec](https://github.com/parallaxinc/BlocklyPropClient/wiki/BlocklyPropClient.macos.spec-Creation-Details) file.
 
 The structure is summarized as follows:
 - __BlocklyPropClient.app__ _application bundle_
