@@ -1,8 +1,10 @@
-The BlocklyPropClient.macos.spec is the build specification file for Mac OS.  This file contains Python executable source generated automatically by the ```pyi-makespec``` command and also later amended to include features not expressible via the pyi-makespec command-line options.
+The BlocklyPropClient.macos.spec is the build specification file for Mac OS.  This file contains Python executable source generated automatically by the ```pyi-makespec``` command and later amended to include features not expressible via the pyi-makespec command-line options.
+
+This spec file is meant to be executed by the PyInstaller application to generate the proper Mac App Bundle format which includes an auto-generated Info.plist bundle description file and an icon file as well as the proper Python resources (executables and libraries).
 
 At the time of this writing, here is the [complete BlocklyPropClient.macos.spec](https://github.com/parallaxinc/BlocklyPropClient/blob/demo/BlocklyPropClient.macos.spec) file to use during Building and Packaging.
 
-##To regenerate a specification file for Mac OS:
+## To regenerate a specification file for Mac OS:
  * Navigate to the project
    * _$ cd ~/PythonProjects/BlocklyPropClient_
  * Activate the _Virtual Python_ environment for BlocklyPropClient
