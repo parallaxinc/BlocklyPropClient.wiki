@@ -1,4 +1,4 @@
-These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Windows).
+These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropClient/wiki/Build-and-Package:-Windows).
 
 ## Windows Configuration
 
@@ -45,4 +45,4 @@ These configuration steps need only be done once per development system.  Once d
     * If you chose to run Inno Setup, just close the _Open_ dialog for now
 
 ## Build and Package
-After configuration (above), follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Windows).
+After configuration (above), follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropClient/wiki/Build-and-Package:-Windows).
