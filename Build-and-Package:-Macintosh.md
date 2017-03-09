@@ -1,4 +1,4 @@
-These steps need to be performed on a [pre-configured development system](https://github.com/PropGit/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
+These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
 
 ## Macintosh Building & Packaging
   * Open a terminal (command-line)
@@ -11,7 +11,7 @@ These steps need to be performed on a [pre-configured development system](https:
   * Build BlocklyPropClient
     * (VPython)$ PyInstaller BlocklyPropClient.macos.spec
       * This builds and stores the application bundle in the ./dist subfolder as BlocklyPropClient.app
-      * See [BlocklyPropClient.macos.spec Details](https://github.com/PropGit/BlocklyPropClient/wiki/BlocklyPropClient.macos.spec-Creation-Details) for more information
+      * See [BlocklyPropClient.macos.spec Details](https://github.com/parallaxinc/BlocklyPropClient/wiki/BlocklyPropClient.macos.spec-Creation-Details) for more information
   * Sign and Package BlocklyPropClient (requires signing certificate in Mac's KeyChain)
     * Navigate to the package folder
       * cd package
