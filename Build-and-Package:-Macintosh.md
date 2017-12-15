@@ -21,7 +21,7 @@ These steps need to be performed on a [pre-configured development system](https:
         * _$ ./mac_app_sign_and_package.sh -a "BlocklyPropClient" -v 0.5.1 -r -f -d_
       * To exclude the FTDI USB Drivers from the installer:
         * _$ ./mac_app_sign_and_package.sh -a "BlocklyPropClient" -v 0.5.1 -d_
-    * The installer package will be written to the ../dist subfolder as BlocklyPropClient-0.5.1-setup-MacOS.pkg
+    * The installer package will be written to the ../dist subfolder as BlocklyPropClient-setup-MacOS.pkg
   * Deactivate the Virtual Environment...
       * _(VPython)$ deactivate_
         * The "(VPython)" prefix will now disappear from your command-line
