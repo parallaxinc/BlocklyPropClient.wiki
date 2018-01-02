@@ -30,7 +30,7 @@ $ cd {path_to_repository}
 $ python BlocklyPropClient.py
 ```
 
-### to execute from pre-built distribution
+### To execute from pre-built distribution
 ```$ /{path_to_distribution}/BlocklyPropClient/BlocklyPropClient```
 
 ## Developers
