@@ -24,9 +24,14 @@ You will first have to install some python dependencies before you can run Block
 
 These can all be installed using the auto-installer by running the following command from the terminal: ```$ python InstallDependencies.py```
 
-Then execute from source: ```$ python BlocklyPropClient.py```
+### To execute from source
+```
+$ cd {path_to_repository}
+$ python BlocklyPropClient.py
+```
 
-or from build: ```$ /{path_to_distribution}/BlocklyPropClient/BlocklyPropClient```
+### to execute from pre-built distribution
+```$ /{path_to_distribution}/BlocklyPropClient/BlocklyPropClient```
 
 ## Developers
 If you are a developer or advanced user, visit the [Developers section](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) for instructions and configuring a development system and building and packaging the BlocklyPropClient.
