@@ -1,6 +1,6 @@
 ***
 # Deprecated
-In 2019 BlocklyProp Client was phased out; replaced by [BlocklyProp Launcher](https://github.com/parallaxinc/BlocklyPropClient_Web).
+In 2019 BlocklyProp Client was phased out; replaced by [BlocklyProp Launcher](https://github.com/parallaxinc/BlocklyPropClient_Web/wiki).
 ***
 ## Introduction
 
